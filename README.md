@@ -1,12 +1,12 @@
 10+ years in IT, still in production.
 
-DevOps Engineer.
+DevOps Engineer. Author. Mentor. Tinkerer.
 
 *Ｂｅ　ｌｉｋｅ　ｗａｔｅｒ．　Ａｄａｐｔ　ｔｏ　ｔｈｅ　ｓｙｓｔｅｍ．　Ｆｉｎｄ　ｔｈｅ　ｐａｔｈ．*
 
 **Recognition**
 
-- **CNCF TAG Infrastructure**
+- **CNCF TAG Infrastructure Tech Lead**
 - **Nebius Fellow**
 - **Linkerd Ambassador**
 
