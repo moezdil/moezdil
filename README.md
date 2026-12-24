@@ -1,8 +1,8 @@
 10+ years in IT, still in production
 
-DevOps Engineer and Tech Lead of the CNCF TAG Infrastructure.
+DevOps Engineer.
 
-*Be like water. Adapt to the system. Find the path.*
+*Ｂｅ　ｌｉｋｅ　ｗａｔｅｒ．　Ａｄａｐｔ　ｔｏ　ｔｈｅ　ｓｙｓｔｅｍ．　Ｆｉｎｄ　ｔｈｅ　ｐａｔｈ．*
 
 **About me**
 
