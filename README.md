@@ -1,6 +1,13 @@
 ```console
-$ uptime
-up 10+ years in IT, load average: still curious
+mesut@cloud-native:~$ uptime
+ up 10+ years in IT, 1 user, load average: curious, curiouser, still curious
+
+mesut@cloud-native:~$ systemctl status mesut.service
+● mesut.service - DevOps Engineer, CNCF TAG Infrastructure Tech Lead
+     Loaded: loaded (/etc/systemd/system/mesut.service; enabled)
+     Active: active (running) for 10+ years
+      Tasks: kubernetes, gpus, observability
+     Memory: mostly logs
 ```
 
 ## Hi there, I'm Mesut Oezdil
@@ -16,9 +23,9 @@ DevOps Engineer and Tech Lead of the CNCF TAG Infrastructure.
 
 ### Recognition
 
-- **CNCF TAG Infrastructure**: Tech Lead, elected Jul 2026 (github.com/cncf/toc, tags/tag-infrastructure)
-- **Nebius Fellow**: Inaugural cohort, 2026 (nebius.com/fellows)
-- **Linkerd Ambassador**: The Linux Foundation, issued Oct 26, 2026, expires Dec 31, 2027
+- **CNCF TAG Infrastructure**: Tech Lead (github.com/cncf/toc, tags/tag-infrastructure)
+- **Nebius Fellow**: Inaugural cohort (nebius.com/fellows)
+- **Linkerd Ambassador**: The Linux Foundation
 
 <a href="https://www.credly.com/org/the-linux-foundation/badge/linkerd-ambassador"><img src="assets/linkerd-ambassador-badge.png" alt="Linkerd Ambassador" width="140" /></a>
 
@@ -35,7 +42,7 @@ DevOps Engineer and Tech Lead of the CNCF TAG Infrastructure.
 
 ### Writing
 
-- [The Service Mesh Operator Pattern Explained](https://www.buoyant.io/blog/the-service-mesh-operator-pattern-what-it-actually-does) on the [Buoyant](https://www.buoyant.io/) blog, September 9, 2026.
+- [The Service Mesh Operator Pattern Explained](https://www.buoyant.io/blog/the-service-mesh-operator-pattern-what-it-actually-does) on the [Buoyant](https://buoyant.io/author/mesut-oezdil/) blog, September 9, 2026.
 - [Does Kubernetes DRA Replace HAMi?](https://www.cncf.io/blog/2026/08/07/does-kubernetes-dra-replace-hami/) on the [CNCF](https://www.cncf.io/) blog, August 7, 2026. Which of HAMi's GPU sharing jobs Dynamic Resource Allocation absorbs, which it doesn't, and how HAMi is being rebuilt on top of DRA.
 
 ### Publications
