@@ -1,4 +1,4 @@
-10+ years in IT, still in production
+10+ years in IT, still in production.
 
 DevOps Engineer.
 
@@ -25,6 +25,14 @@ DevOps Engineer.
 <a href="https://www.credly.com/org/practical-devsecops/badge/certified-devsecops-professional-cdp"><img src="assets/cdp-badge.png" alt="CDP: Certified DevSecOps Professional" width="100" /></a>
 <a href="https://nebius.com/certification"><img src="assets/nebius-ai-cloudops-engineer-certification.png" alt="Nebius AI CloudOps Engineer Certification" width="100" /></a>
 <a href="https://nebius.com/certification"><img src="assets/nebius-agentic-ai-builder-certification.png" alt="Nebius Agentic AI Builder Certification" width="100" /></a>
+</p>
+
+**Speaking**
+
+<p>
+<img src="assets/kubecon-cloudnativecon-na-2026-speaker-badge.png" alt="KubeCon + CloudNativeCon North America 2026 Speaker Badge" width="100" />
+<a href="https://www.credly.com/org/the-linux-foundation/badge/agntcon-mcpcon-north-america-2026-speaker-badge"><img src="assets/agntcon-mcpcon-na-2026-speaker-badge.png" alt="AGNTCon + MCPCon North America 2026 Speaker Badge" width="100" /></a>
+<a href="https://www.virtualbadge.io/certificate-validator?credential=b9e7bf46-ded8-433b-98c3-e2d8d0b4d504"><img src="assets/platformcon-2026-speaker-badge.png" alt="PlatformCon 2026 Speaker Badge" width="100" /></a>
 </p>
 
 **Writing**
