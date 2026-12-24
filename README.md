@@ -4,16 +4,11 @@ DevOps Engineer.
 
 *Ｂｅ　ｌｉｋｅ　ｗａｔｅｒ．　Ａｄａｐｔ　ｔｏ　ｔｈｅ　ｓｙｓｔｅｍ．　Ｆｉｎｄ　ｔｈｅ　ｐａｔｈ．*
 
-**About me**
-
-- Find me on [Linktree](https://linktr.ee/mesutoezdil)
-- If you like my work, you can [sponsor me](https://github.com/sponsors/moezdil)
-
 **Recognition**
 
-- **CNCF TAG Infrastructure**: Tech Lead (github.com/cncf/toc, tags/tag-infrastructure)
-- **Nebius Fellow**: Inaugural cohort (nebius.com/fellows)
-- **Linkerd Ambassador**: The Linux Foundation
+- **CNCF TAG Infrastructure**
+- **Nebius Fellow**
+- **Linkerd Ambassador**
 
 <a href="https://www.credly.com/org/the-linux-foundation/badge/linkerd-ambassador"><img src="assets/linkerd-ambassador-badge.png" alt="Linkerd Ambassador" width="140" /></a>
 
