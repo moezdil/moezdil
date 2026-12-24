@@ -1,4 +1,4 @@
-<h1 align="center">10+ years in IT, still in production</h1>
+10+ years in IT, still in production
 
 ## Hi there, I'm Mesut Oezdil
 
@@ -21,12 +21,9 @@ DevOps Engineer and Tech Lead of the CNCF TAG Infrastructure.
 
 ### Certifications
 
-- **CKS**: Certified Kubernetes Security Specialist
-- **CKA**: Certified Kubernetes Administrator
-- **CDP**: Certified DevSecOps Professional
-- **Nebius AI CloudOps Engineer, Associate**: issued Jul 2026, expires Jul 2029
-- **Nebius Agentic AI Builder, Associate**
-
+<img src="assets/cks-badge.png" alt="CKS: Certified Kubernetes Security Specialist" width="140" />
+<img src="assets/cka-badge.png" alt="CKA: Certified Kubernetes Administrator" width="140" />
+<a href="https://www.credly.com/org/practical-devsecops/badge/certified-devsecops-professional-cdp"><img src="assets/cdp-badge.png" alt="CDP: Certified DevSecOps Professional" width="140" /></a>
 <a href="https://nebius.com/certification"><img src="assets/nebius-ai-cloudops-engineer-certification.png" alt="Nebius AI CloudOps Engineer Certification" width="140" /></a>
 <a href="https://nebius.com/certification"><img src="assets/nebius-agentic-ai-builder-certification.png" alt="Nebius Agentic AI Builder Certification" width="140" /></a>
 
