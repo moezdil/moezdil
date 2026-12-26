@@ -2,8 +2,10 @@
 
 DevOps Engineer. Author. Mentor. Tinkerer.
 
-*Ｂｅ　ｌｉｋｅ　ｗａｔｅｒ．　
+*Ｂｅ　ｌｉｋｅ　ｗａｔｅｒ．
+
 Ａｄａｐｔ　ｔｏ　ｔｈｅ　ｓｙｓｔｅｍ．　
+
 Ｆｉｎｄ　ｔｈｅ　ｐａｔｈ．*
 
 **Recognition**
