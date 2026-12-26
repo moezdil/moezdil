@@ -1,8 +1,10 @@
-10+ years in IT, still in production.
+10+ years . . . still in production.
 
 DevOps Engineer. Author. Mentor. Tinkerer.
 
-*Ｂｅ　ｌｉｋｅ　ｗａｔｅｒ．　Ａｄａｐｔ　ｔｏ　ｔｈｅ　ｓｙｓｔｅｍ．　Ｆｉｎｄ　ｔｈｅ　ｐａｔｈ．*
+*Ｂｅ　ｌｉｋｅ　ｗａｔｅｒ．　
+Ａｄａｐｔ　ｔｏ　ｔｈｅ　ｓｙｓｔｅｍ．　
+Ｆｉｎｄ　ｔｈｅ　ｐａｔｈ．*
 
 **Recognition**
 
